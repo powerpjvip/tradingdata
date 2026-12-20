@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:03:34Z",
+  "updated": "2026-12-20T18:18:19Z",
   "data": {
     "sp": {
       "price": 7301.33,
@@ -17,8 +17,8 @@
       "src": "GHA"
     },
     "inr": {
-      "price": 92.31,
-      "chgPct": 0.03,
+      "price": 92.29,
+      "chgPct": 0.01,
       "src": "GHA"
     },
     "crude": {
