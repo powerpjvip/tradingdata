@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:08:22Z",
+  "updated": "2026-12-20T07:59:00Z",
   "data": {
     "sp": {
       "price": 7301.33,
@@ -22,8 +22,8 @@
       "src": "GHA"
     },
     "crude": {
-      "price": 81.25,
-      "chgPct": 0.84,
+      "price": 80.69,
+      "chgPct": 0.15,
       "src": "GHA"
     },
     "gold": {
@@ -32,8 +32,8 @@
       "src": "GHA"
     },
     "silver": {
-      "price": 42.75,
-      "chgPct": -0.32,
+      "price": 43.14,
+      "chgPct": 0.59,
       "src": "GHA"
     },
     "n50": {
