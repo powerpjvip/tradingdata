@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:41:24Z",
+  "updated": "2026-12-30T02:59:34Z",
   "data": {
     "sp": {
       "price": 7393.4,
@@ -18,22 +18,22 @@
     },
     "inr": {
       "price": 93.57,
-      "chgPct": 0.09,
+      "chgPct": 0.0,
       "src": "GHA"
     },
     "crude": {
-      "price": 78.75,
-      "chgPct": -2.66,
+      "price": 78.38,
+      "chgPct": -3.11,
       "src": "GHA"
     },
     "gold": {
-      "price": 3556.2,
-      "chgPct": -1.72,
+      "price": 3560.3,
+      "chgPct": -1.61,
       "src": "GHA"
     },
     "silver": {
-      "price": 41.4,
-      "chgPct": -3.02,
+      "price": 41.37,
+      "chgPct": -3.09,
       "src": "GHA"
     },
     "n50": {
@@ -47,8 +47,8 @@
       "src": "GHA"
     },
     "sx": {
-      "price": 81906.22,
-      "chgPct": -0.69,
+      "price": 82181.98,
+      "chgPct": -0.36,
       "src": "GHA"
     },
     "fn": {
@@ -58,7 +58,7 @@
     },
     "vix": {
       "price": 13.1,
-      "chgPct": 0.82,
+      "chgPct": 0.85,
       "src": "GHA"
     },
     "t_RELIANCE": {
