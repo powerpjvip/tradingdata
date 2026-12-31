@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:01:33Z",
+  "updated": "2026-12-31T03:40:25Z",
   "data": {
     "sp": {
       "price": 7331.44,
@@ -17,33 +17,33 @@
       "src": "GHA"
     },
     "inr": {
-      "price": 93.68,
-      "chgPct": 0.12,
+      "price": 93.87,
+      "chgPct": 0.21,
       "src": "GHA"
     },
     "n50": {
-      "price": 25078.65,
-      "chgPct": -0.57,
+      "price": 25113.45,
+      "chgPct": -0.44,
       "src": "GHA"
     },
     "bn": {
-      "price": 62653.45,
-      "chgPct": -0.24,
+      "price": 62587.75,
+      "chgPct": -0.34,
       "src": "GHA"
     },
     "sx": {
-      "price": 81642.69,
-      "chgPct": -0.32,
+      "price": 81546.42,
+      "chgPct": -0.44,
       "src": "GHA"
     },
     "fn": {
-      "price": 27855.5,
-      "chgPct": -1.33,
+      "price": 27884.7,
+      "chgPct": -1.22,
       "src": "GHA"
     },
     "vix": {
       "price": 13.39,
-      "chgPct": 2.07,
+      "chgPct": 2.1,
       "src": "GHA"
     },
     "t_RELIANCE": {
